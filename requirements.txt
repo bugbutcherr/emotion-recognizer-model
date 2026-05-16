@@ -1,0 +1,9 @@
+tensorflow
+torch
+torchaudio
+librosa
+transformers
+scikit-learn
+matplotlib
+seaborn
+tqdm

@@ -1,0 +1,23 @@
+# Environments
+envemodet/
+.env
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets
+data/
+
+# Model outputs (Optional: you can remove this if you want to push your .keras model)
+Results/
+results/
+
+# Temporary files
+get-pip.py
+temp_recording.wav
+.DS_Store
